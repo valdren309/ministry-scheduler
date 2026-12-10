@@ -1,0 +1,120 @@
+{
+  "quarter_label": "2026-Q4",
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31",
+  "recurring_weekly": [
+    {
+      "day_of_week": "Sunday",
+      "time": "08:30",
+      "title": "Sunday 8:30 AM Mass",
+      "template_id": "sun_830a_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Sunday",
+      "time": "10:30",
+      "title": "Sunday 10:30 AM Mass",
+      "template_id": "sun_1030a_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Monday",
+      "time": "08:30",
+      "title": "Monday 8:30 AM Daily Mass",
+      "template_id": "weekday_830a_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Tuesday",
+      "time": "08:30",
+      "title": "Tuesday 8:30 AM Daily Mass",
+      "template_id": "weekday_830a_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Wednesday",
+      "time": "08:30",
+      "title": "Wednesday 8:30 AM Daily Mass",
+      "template_id": "weekday_830a_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Thursday",
+      "time": "17:30",
+      "title": "Thursday 5:30 PM Daily Mass",
+      "template_id": "thu_530p_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Friday",
+      "time": "08:30",
+      "title": "Friday 8:30 AM Daily Mass",
+      "template_id": "weekday_830a_mass",
+      "location": "Church"
+    },
+    {
+      "day_of_week": "Friday",
+      "time": "15:00",
+      "title": "Friday 3:00 PM Divine Mercy Chaplet",
+      "template_id": "fri_300p_divine_mercy",
+      "location": "Chapel"
+    },
+    {
+      "day_of_week": "Saturday",
+      "time": "17:00",
+      "title": "Saturday 5:00 PM Vigil Mass",
+      "template_id": "sat_500p_mass",
+      "location": "Church"
+    }
+  ],
+  "special_events": [
+    {
+      "date": "2026-12-05",
+      "time": "08:30",
+      "title": "1st Saturday Mary's Mass",
+      "template_id": "weekday_830a_mass",
+      "location": "Church"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "16:30",
+      "title": "Christmas Eve 4:30 PM Mass (Church)",
+      "template_id": "sat_500p_mass",
+      "location": "Church",
+      "extra_roles": {
+        "Cherub Choir": 5
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "time": "16:30",
+      "title": "Christmas Eve 4:30 PM Mass (MPR)",
+      "template_id": "sun_830a_mass",
+      "location": "MPR",
+      "extra_roles": {
+        "Magnificat Choir": 5
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "time": "19:30",
+      "title": "Christmas Eve 7:30 PM Mass (Church)",
+      "template_id": "sun_830a_mass",
+      "location": "Church"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "00:00",
+      "title": "Christmas Eve Midnight Mass (Church)",
+      "template_id": "sat_500p_mass",
+      "location": "Church"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "09:00",
+      "title": "Christmas Day 9:00 AM Mass (Church)",
+      "template_id": "sun_830a_mass",
+      "location": "Church"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+[
+  {
+    "id": "m_001",
+    "name": "Father Thomas Graeve",
+    "qualified_roles": ["Priest"],
+    "preferred_times": ["08:30", "17:00"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_002",
+    "name": "Father Marcus Arend",
+    "qualified_roles": ["Priest"],
+    "preferred_times": ["10:30", "17:30"],
+    "blackout_dates": ["2026-12-25"],
+    "family_id": null
+  },
+  {
+    "id": "m_003",
+    "name": "Father Julian Whitlatch",
+    "qualified_roles": ["Priest"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_004",
+    "name": "Garrett Schweers",
+    "qualified_roles": ["Camera", "Software", "Soundboard"],
+    "preferred_times": ["17:00"],
+    "blackout_dates": [],
+    "family_id": "fam_01"
+  },
+  {
+    "id": "m_005",
+    "name": "Clara Schweers",
+    "qualified_roles": ["Lector 1", "Eucharistic Minister"],
+    "preferred_times": ["17:00"],
+    "blackout_dates": [],
+    "family_id": "fam_01"
+  },
+  {
+    "id": "m_006",
+    "name": "Owen Schweers",
+    "qualified_roles": ["Cherub Choir", "Altar Server"],
+    "preferred_times": ["17:00"],
+    "blackout_dates": [],
+    "family_id": "fam_01",
+    "guardian_id": "m_004"
+  },
+  {
+    "id": "m_007",
+    "name": "Nolan Baumhover",
+    "qualified_roles": ["Software", "Soundboard", "Daily Camera"],
+    "preferred_times": ["08:30"],
+    "blackout_dates": ["2026-12-24"],
+    "family_id": "fam_02"
+  },
+  {
+    "id": "m_008",
+    "name": "Tessa Baumhover",
+    "qualified_roles": ["Sacristan", "Eucharistic Assistant", "Eucharistic Minister"],
+    "preferred_times": ["08:30"],
+    "blackout_dates": ["2026-12-24"],
+    "family_id": "fam_02"
+  },
+  {
+    "id": "m_009",
+    "name": "Maya Baumhover",
+    "qualified_roles": ["Senior Server", "Altar Server"],
+    "preferred_times": ["08:30"],
+    "blackout_dates": ["2026-12-24"],
+    "family_id": "fam_02",
+    "guardian_id": "m_007"
+  },
+  {
+    "id": "m_010",
+    "name": "Caleb Vortherms",
+    "qualified_roles": ["Hospitality Captain", "Hospitality", "Cross"],
+    "preferred_times": ["10:30"],
+    "blackout_dates": [],
+    "family_id": "fam_03"
+  },
+  {
+    "id": "m_011",
+    "name": "Hannah Vortherms",
+    "qualified_roles": ["Lector 2", "Lector Petitions", "Eucharistic Minister"],
+    "preferred_times": ["10:30"],
+    "blackout_dates": [],
+    "family_id": "fam_03"
+  },
+  {
+    "id": "m_012",
+    "name": "Liam Vortherms",
+    "qualified_roles": ["Altar Server", "Cherub Choir"],
+    "preferred_times": ["10:30"],
+    "blackout_dates": [],
+    "family_id": "fam_03",
+    "guardian_id": "m_010"
+  },
+  {
+    "id": "m_013",
+    "name": "Gavin Harmeyer",
+    "qualified_roles": ["Cross", "Senior Server", "Altar Server"],
+    "preferred_times": ["17:00", "08:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_014",
+    "name": "Elena Tandia",
+    "qualified_roles": ["Cross", "Senior Server", "Altar Server"],
+    "preferred_times": ["08:30", "10:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_015",
+    "name": "Lucas Kutscher",
+    "qualified_roles": ["Altar Server", "Cherub Choir"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_016",
+    "name": "Chloe Riewer",
+    "qualified_roles": ["Altar Server", "Cherub Choir"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_017",
+    "name": "Sienna Fitzpatrick",
+    "qualified_roles": ["Altar Server", "Cherub Choir"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_018",
+    "name": "Victor Steemken",
+    "qualified_roles": ["Sacristan", "Eucharistic Assistant", "Eucharistic Minister"],
+    "preferred_times": ["17:00", "10:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_019",
+    "name": "Miriam Ossian",
+    "qualified_roles": ["Sacristan", "Eucharistic Assistant", "Eucharistic Minister"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_020",
+    "name": "Arthur DeLanoit",
+    "qualified_roles": ["Eucharistic Minister", "Hospitality Captain", "Hospitality"],
+    "preferred_times": ["17:00"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_021",
+    "name": "Beatrice Copley",
+    "qualified_roles": ["Eucharistic Minister", "Lector 1", "Lector 2"],
+    "preferred_times": ["08:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_022",
+    "name": "desmond Sargent",
+    "qualified_roles": ["Eucharistic Minister", "Lector Petitions", "Magnificat Choir"],
+    "preferred_times": ["10:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_023",
+    "name": "Phoebe Berberich",
+    "qualified_roles": ["Eucharistic Minister", "Hospitality", "Magnificat Choir"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_024",
+    "name": "Walter Laxamana",
+    "qualified_roles": ["Lector 1", "Lector 2", "Lector Petitions", "Daily Lector 1"],
+    "preferred_times": ["08:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_025",
+    "name": "Nadia Rondeau",
+    "qualified_roles": ["Camera", "Software", "Soundboard", "Daily Software"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_026",
+    "name": "Simon Primmer",
+    "qualified_roles": ["Camera", "Soundboard", "Daily Soundboard"],
+    "preferred_times": ["17:30", "17:00"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_027",
+    "name": "Audrey Stanfel",
+    "qualified_roles": ["Cantor", "Accompanist", "Magnificat Choir"],
+    "preferred_times": ["17:00", "08:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_028",
+    "name": "Miles Burlage",
+    "qualified_roles": ["Cantor", "Accompanist", "Magnificat Choir"],
+    "preferred_times": ["10:30", "15:00"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_029",
+    "name": "Sylvia Hart",
+    "qualified_roles": ["Accompanist", "Cantor", "Magnificat Choir"],
+    "preferred_times": [],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_030",
+    "name": "Evelyn Sieczkowski",
+    "qualified_roles": ["Daily Sacristan", "Daily Sacristan Thu", "Daily Eucharistic Minister", "Divine Mercy Chaplet"],
+    "preferred_times": ["08:30", "15:00"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_031",
+    "name": "Bernard Hanlon",
+    "qualified_roles": ["Daily Sacristan", "Daily Lector 1", "Daily Eucharistic Minister", "Daily Camera", "Divine Mercy Chaplet"],
+    "preferred_times": ["08:30", "17:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_032",
+    "name": "Doris Lickteig",
+    "qualified_roles": ["Daily Sacristan", "Daily Sacristan Thu", "Daily Software", "Daily Soundboard", "Hospitality"],
+    "preferred_times": ["08:30", "17:30"],
+    "blackout_dates": [],
+    "family_id": null
+  },
+  {
+    "id": "m_team_01",
+    "name": "Owen & Tessa Ryherd",
+    "qualified_roles": ["Soundboard"],
+    "preferred_times": ["08:30"],
+    "blackout_dates": [],
+    "family_id": "fam_04",
+    "member_ids": ["m_033", "m_034"]
+  },
+  {
+    "id": "m_team_02",
+    "name": "Caleb & Hannah Carey",
+    "qualified_roles": ["Cantor"],
+    "preferred_times": ["10:30", "17:00"],
+    "blackout_dates": [],
+    "family_id": "fam_05",
+    "member_ids": ["m_035", "m_036"]
+  }
+]

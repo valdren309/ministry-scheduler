@@ -1,0 +1,111 @@
+{
+  "sat_500p_mass": {
+    "name": "Saturday 5:00 PM Vigil Mass",
+    "category": "weekend_mass",
+    "is_major_feast": false,
+    "auto_schedule": true,
+    "roles": {
+      "Cross": 1,
+      "Senior Server": 1,
+      "Altar Server": 3,
+      "Sacristan": 1,
+      "Eucharistic Assistant": 1,
+      "Eucharistic Minister": 3,
+      "Lector 1": 1,
+      "Lector 2": 1,
+      "Lector Petitions": 1,
+      "Hospitality Captain": 1,
+      "Hospitality": 2,
+      "Cantor": 1,
+      "Accompanist": 1,
+      "Camera": 1,
+      "Software": 1,
+      "Priest": 1
+    }
+  },
+  "sun_830a_mass": {
+    "name": "Sunday 8:30 AM Mass",
+    "category": "weekend_mass",
+    "is_major_feast": false,
+    "auto_schedule": true,
+    "roles": {
+      "Cross": 1,
+      "Senior Server": 1,
+      "Altar Server": 3,
+      "Sacristan": 1,
+      "Eucharistic Assistant": 1,
+      "Eucharistic Minister": 3,
+      "Lector 1": 1,
+      "Lector 2": 1,
+      "Lector Petitions": 1,
+      "Hospitality Captain": 1,
+      "Hospitality": 2,
+      "Cantor": 1,
+      "Accompanist": 1,
+      "Soundboard": 1,
+      "Priest": 1
+    }
+  },
+  "sun_1030a_mass": {
+    "name": "Sunday 10:30 AM Mass",
+    "category": "weekend_mass",
+    "is_major_feast": false,
+    "auto_schedule": true,
+    "roles": {
+      "Cross": 1,
+      "Senior Server": 1,
+      "Altar Server": 3,
+      "Sacristan": 1,
+      "Eucharistic Assistant": 1,
+      "Eucharistic Minister": 3,
+      "Lector 1": 1,
+      "Lector 2": 1,
+      "Lector Petitions": 1,
+      "Hospitality Captain": 1,
+      "Hospitality": 2,
+      "Cantor": 1,
+      "Accompanist": 1,
+      "Soundboard": 1,
+      "Priest": 1
+    }
+  },
+  "weekday_830a_mass": {
+    "name": "Mon–Wed, Fri 8:30 AM Daily Mass",
+    "category": "weekday_mass",
+    "is_major_feast": false,
+    "auto_schedule": true,
+    "roles": {
+      "Daily Sacristan": 1,
+      "Daily Eucharistic Minister": 1,
+      "Daily Lector 1": 1,
+      "Daily Camera": 1,
+      "Daily Software": 1,
+      "Priest": 1
+    }
+  },
+  "thu_530p_mass": {
+    "name": "Thu 5:30 PM Daily Mass",
+    "category": "weekday_mass",
+    "is_major_feast": false,
+    "auto_schedule": true,
+    "roles": {
+      "Daily Sacristan Thu": 1,
+      "Daily Lector 1": 1,
+      "Daily Soundboard": 1,
+      "Cantor": 1,
+      "Accompanist": 1,
+      "Priest": 1
+    }
+  },
+  "fri_300p_divine_mercy": {
+    "name": "Fri 3:00 PM Divine Mercy Chaplet",
+    "category": "service",
+    "is_major_feast": false,
+    "auto_schedule": true,
+    "roles": {
+      "Accompanist": 1,
+      "Divine Mercy Chaplet": 1,
+      "Priest": 1
+    }
+  }
+}
