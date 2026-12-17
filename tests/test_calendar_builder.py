@@ -31,14 +31,18 @@ def make_weekly_entry(
     time: str,
     title: str,
     location: str = "Church",
+    skip_dates: list[str] | None = None,
 ) -> dict[str, object]:
-    return {
+    entry: dict[str, object] = {
         "day_of_week": day_of_week,
         "time": time,
         "title": title,
         "template_id": "test_mass",
         "location": location,
     }
+    if skip_dates is not None:
+        entry["skip_dates"] = skip_dates
+    return entry
 
 
 def make_special_entry(
@@ -169,3 +173,49 @@ def test_events_are_sorted_and_generated_ids_are_unique():
     assert [event.time for event in events] == ["08:30", "09:00", "10:30"]
     event_ids = [event.id for event in events]
     assert len(event_ids) == len(set(event_ids))
+
+def test_recurring_event_skips_configured_date_but_runs_next_week():
+    templates = {"test_mass": make_template()}
+    calendar = make_calendar(
+        "2026-12-24",
+        "2026-12-31",
+        recurring_weekly=[
+            make_weekly_entry(
+                "Thursday",
+                "17:30",
+                "Thursday Daily Mass",
+                skip_dates=["2026-12-24"],
+            ),
+            make_weekly_entry("Thursday", "18:00", "Evening Prayer"),
+        ],
+    )
+
+    events = build_events(templates, calendar)
+
+    assert [(event.date, event.title) for event in events] == [
+        ("2026-12-24", "Evening Prayer"),
+        ("2026-12-31", "Thursday Daily Mass"),
+        ("2026-12-31", "Evening Prayer"),
+    ]
+
+
+def test_recurring_event_skips_friday_christmas_but_runs_next_friday():
+    templates = {"test_mass": make_template()}
+    calendar = make_calendar(
+        "2026-12-25",
+        "2027-01-01",
+        recurring_weekly=[
+            make_weekly_entry(
+                "Friday",
+                "08:30",
+                "Friday Daily Mass",
+                skip_dates=["2026-12-25"],
+            ),
+        ],
+    )
+
+    events = build_events(templates, calendar)
+
+    assert [(event.date, event.title) for event in events] == [
+        ("2027-01-01", "Friday Daily Mass"),
+    ]

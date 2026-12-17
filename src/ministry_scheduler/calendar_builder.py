@@ -37,6 +37,13 @@ def build_events(
 
         for weekly_event in recurring_weekly:
             if weekday == cast(str, weekly_event["day_of_week"]):
+                skip_dates = cast(
+                    list[str],
+                    weekly_event.get("skip_dates", []),
+                )
+                if current_date.isoformat() in skip_dates:
+                    continue
+
                 template_id = cast(str, weekly_event["template_id"])
                 event_list.append(
                     _build_event(

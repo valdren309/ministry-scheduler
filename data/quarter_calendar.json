@@ -43,14 +43,16 @@
       "time": "17:30",
       "title": "Thursday 5:30 PM Daily Mass",
       "template_id": "thu_530p_mass",
-      "location": "Church"
+      "location": "Church",
+      "skip_dates": ["2026-12-24"]
     },
     {
       "day_of_week": "Friday",
       "time": "08:30",
       "title": "Friday 8:30 AM Daily Mass",
       "template_id": "weekday_830a_mass",
-      "location": "Church"
+      "location": "Church",
+      "skip_dates": ["2026-12-25"]
     },
     {
       "day_of_week": "Friday",
